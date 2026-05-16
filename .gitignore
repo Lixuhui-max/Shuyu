@@ -1,0 +1,5 @@
+backend/target/
+backend/.idea/
+frontend/dist/
+frontend/vite.config.ts.timestamp-*.mjs
+shuyou-deploy.zip
